@@ -96,3 +96,11 @@ def test_takeover_card_has_title_lines_and_portrait():
     assert "ON TEMPORARY ASSIGNMENT" in content
     assert 'stroke-linecap="round"' in svg and "<circle" in svg  # portrait dots + rings
     assert "—" not in svg
+
+
+def test_load_icon_paths_joins_multi_path_icons(tmp_path):
+    from profile_assets.icons import load_icon_paths
+
+    (tmp_path / "two.svg").write_text(
+        '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M0 0h1v1z"/><path d="M5 5h1v1z"/></svg>')
+    assert load_icon_paths(tmp_path)["two"] == "M0 0h1v1zM5 5h1v1z"

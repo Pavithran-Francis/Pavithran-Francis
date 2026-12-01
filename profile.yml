@@ -81,7 +81,7 @@ orchestra:
       plays: DevOps & Tools
       players:
         - {name: Docker, icon: docker}
-        - {name: Azure, mono: Az}
+        - {name: Azure, icon: microsoftazure}
         - {name: Cloud Run, icon: googlecloud}
         - {name: Actions, icon: githubactions}
         - {name: Vercel, icon: vercel}
@@ -96,8 +96,8 @@ orchestra:
     players:
       - {name: Claude, icon: claude}
       - {name: Copilot, icon: githubcopilot}
-      - {name: Cursor, icon: cursor}
-      - {name: Copilot Studio, mono: CS}
+      - {name: Grok Build, icon: cursor}   # Cursor was renamed Grok Build (30 Nov 2026); same cube logo
+      - {name: Copilot Studio, icon: microsoftcopilot}
 
 repertoire:
   title: Repertoire

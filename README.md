@@ -3,7 +3,7 @@
 </p>
 
 <details>
-<summary align="center"><h2>😎 <code>&nbsp;Check out my section before he notices&nbsp;</code></h2></summary>
+<summary align="center"><h2>Check out my section before he notices</h2></summary>
 
 <br/>
 
@@ -34,7 +34,7 @@ privacy-preserving fraud detection for my final-year project.
 *Tutti · everyone on stage*
 
 <p align="center">
-  <img alt="Skills as an orchestra seating chart. Strings (backend): FastAPI, Node.js, Express, Spring Boot, SQLAlchemy, MySQL, MongoDB. Woodwinds (languages): Java, TypeScript, JavaScript, Python, Swift. Keys and harp (ML): PyTorch, PyG, scikit-learn, XGBoost, pandas. Brass (frontend): React, Next.js, Angular, Tailwind, Bootstrap, HTML5, CSS3, Figma. Percussion (DevOps and tools): Docker, Azure, Cloud Run, GitHub Actions, Vercel, pytest, Git, Bitbucket, Jira, Postman. Podium (AI tools): Claude, Copilot, Cursor, Copilot Studio." src="assets/orchestra.svg" width="100%">
+  <img alt="Skills as an orchestra seating chart. Strings (backend): FastAPI, Node.js, Express, Spring Boot, SQLAlchemy, MySQL, MongoDB. Woodwinds (languages): Java, TypeScript, JavaScript, Python, Swift. Keys and harp (ML): PyTorch, PyG, scikit-learn, XGBoost, pandas. Brass (frontend): React, Next.js, Angular, Tailwind, Bootstrap, HTML5, CSS3, Figma. Percussion (DevOps and tools): Docker, Azure, Cloud Run, GitHub Actions, Vercel, pytest, Git, Bitbucket, Jira, Postman. Podium (AI tools): Claude, Copilot, Grok Build, Copilot Studio." src="assets/orchestra.svg" width="100%">
 </p>
 
 ## III. Repertoire

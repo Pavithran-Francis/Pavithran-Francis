@@ -13,12 +13,12 @@ _PATH_RE = re.compile(r'<path[^>]*\sd="([^"]+)"')
 
 
 def load_icon_paths(icon_dir: Path) -> Dict[str, str]:
-    """Map slug -> path data for every <slug>.svg in icon_dir."""
+    """Map slug -> path data for every <slug>.svg in icon_dir (all of an icon's paths, joined)."""
     out = {}
     for f in sorted(icon_dir.glob("*.svg")):
-        match = _PATH_RE.search(f.read_text())
-        if match:
-            out[f.stem] = match.group(1)
+        paths = _PATH_RE.findall(f.read_text())
+        if paths:
+            out[f.stem] = "".join(paths)
     return out
 
 
