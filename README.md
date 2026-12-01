@@ -1,27 +1,92 @@
-# 👋 About Me:
-Hey there! 👋 I'm Pavithran Francis, a computer science student who’s also a classical clarinetist 🎶. I enjoy creating things with code, learning new stuff, and bringing ideas to life.<br><br>When I’m not coding, you’ll probably find me playing music with an orchestra or working on random projects that mix creativity and tech. Always excited to connect, learn, and build cool things together!
+<p align="center"><b>வணக்கம் · ආයුබෝවන් · Hello</b></p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img alt="pavi@colombo — neofetch: braille portrait of Pavithran Francis beside system info" src="assets/hero-light.svg" width="100%">
+  </picture>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pavithranfrancis) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pavithranfrancis) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavithranfrancis123@gmail.com) 
+<p align="center">
+  <sub>~ P R O G R A M M E ~</sub><br/>
+  <a href="#i-overture">I. Overture</a> · · · · · · · about me<br/>
+  <a href="#ii-the-orchestra">II. The Orchestra</a> · · · · · · · skills<br/>
+  <a href="#iii-repertoire">III. Repertoire</a> · · · · · · · projects<br/>
+  <a href="#iv-in-rehearsal">IV. In Rehearsal</a> · · · · · · · now building<br/>
+  <a href="#v-finale-">V. Finale</a> · · · · · · · contact
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=plastic&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=plastic&logo=framer&logoColor=blue) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=plastic&logo=gimp&logoColor=FFFFFF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pavithran-Francis&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pavithran-Francis&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pavithran-Francis&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## I. Overture
+*Adagio — an introduction*
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pavithran-Francis&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+I'm Pavithran, a final-year Computer Science student in Colombo who plays two instruments:
+a keyboard and a B♭ clarinet.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+By day I build full-stack products and native macOS apps; by night I'm in the clarinet section
+of the Symphony Orchestra of Sri Lanka. Both taught me the same thing — rehearse until it's
+reliable, then perform like it's easy.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Pavithran-Francis&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## II. The Orchestra
+*Tutti — everyone on stage*
 
----
-[![](https://visitcount.itsvg.in/api?id=Pavithran-Francis&icon=4&color=13)](https://visitcount.itsvg.in)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/orchestra-dark.svg">
+    <img alt="Skills as an orchestra seating chart. Strings (backend): FastAPI, Node.js, Express, Spring Boot, SQLAlchemy, MySQL, MongoDB. Woodwinds (languages): Java, TypeScript, JavaScript, Python, Swift. Keys and harp (ML): PyTorch, PyG, scikit-learn, XGBoost, pandas. Brass (frontend): React, Next.js, Angular, Tailwind, Bootstrap, HTML5, CSS3, Figma. Percussion (DevOps and tools): Docker, Azure, Cloud Run, GitHub Actions, Vercel, pytest, Git, Bitbucket, Jira, Postman. Podium (AI tools): Claude, Copilot, Cursor, Copilot Studio." src="assets/orchestra-light.svg" width="100%">
+  </picture>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## III. Repertoire
+*Allegro — works performed*
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/repertoire-header-dark.svg">
+    <img alt="Repertoire — Pavithran Francis · 3 works" src="assets/repertoire-header-light.svg" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dark.svg">
+    <img alt="1. PAVIX — Swift · macOS — v0.5.1 · private" src="assets/track-1-light.svg" width="100%">
+  </picture>
+  <a href="https://github.com/Pavithran-Francis/music-notation-transposer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dark.svg">
+    <img alt="2. Sheet Music Transposer — FastAPI · React — open source" src="assets/track-2-light.svg" width="100%">
+  </picture></a>
+  <a href="https://tic-tac-toe-six-sooty-85.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dark.svg">
+    <img alt="3. Tic-Tac-Toe Live — React · Socket.IO — live" src="assets/track-3-light.svg" width="100%">
+  </picture></a>
+  <br/><sub><a href="https://github.com/Pavithran-Francis/Tic-Tac-Toe">Tic-Tac-Toe source →</a></sub>
+</p>
+
+## IV. In Rehearsal
+*Andante — works in progress*
+
+| Work | Stage | Next call |
+|---|---|---|
+| **FedTG-FraudBench** · FYP: federated temporal graph learning for cross-bank fraud detection | Proposal approved · benchmark PoC passed | IPD · Jan 2027 |
+| **PAVIX v0.6** | Insights · 3D · onboarding | v0.6.0 release |
+| 🎧 **???** | *Something with Spotify & people.* | *Soon.* |
+
+## V. Finale 𝄐
+*Fortissimo — come say hello*
+
+<p align="center">
+  <a href="https://linkedin.com/in/pavithranfrancis"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ticket-linkedin-dark.svg">
+    <img alt="Admit one — LinkedIn /pavithranfrancis" src="assets/ticket-linkedin-light.svg" width="400">
+  </picture></a>
+  <a href="mailto:pavithranfrancis123@gmail.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ticket-email-dark.svg">
+    <img alt="Admit one — Email, say hello" src="assets/ticket-email-light.svg" width="400">
+  </picture></a>
+</p>
+
+<p align="center"><i>— Fin. —</i></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pavithran-Francis/Pavithran-Francis/output/snake-dark.svg">
+    <img alt="Contribution graph being eaten by a gold snake" src="https://raw.githubusercontent.com/Pavithran-Francis/Pavithran-Francis/output/snake-light.svg" width="100%">
+  </picture>
+</p>
