@@ -22,9 +22,9 @@ takeover:
   outline: false    # the photo's own dark background needs no silhouette outline
   title: Robert Pattinson
   lines:
-    - is taking care of
-    - my GitHub profile now.
-  tagline: On temporary assignment
+    - took my job maintaining
+    - my GitHub profile.
+  tagline: I've been replaced
 
 # Contents under the hero; README links each row to its section heading.
 programme:

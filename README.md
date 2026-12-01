@@ -1,9 +1,9 @@
 <p align="center">
-  <img alt="Robert Pattinson is taking care of my GitHub profile now." src="assets/takeover.svg" width="100%">
+  <img alt="Robert Pattinson took my job maintaining my GitHub profile. I've been replaced." src="assets/takeover.svg" width="100%">
 </p>
 
 <details>
-<summary align="center"><kbd>&nbsp;<b>REVEAL PAVITHRAN'S INFO</b>&nbsp;</kbd></summary>
+<summary align="center"><h2>🕶️ <code>&nbsp;Check out my section before he notices&nbsp;</code></h2></summary>
 
 <br/>
 
