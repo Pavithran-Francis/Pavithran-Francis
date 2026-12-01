@@ -81,3 +81,18 @@ def test_programme_row_drops_leader_when_text_is_too_long():
 
     row = render_programme_row({"numeral": "I.", "title": "A" * 40, "desc": "B" * 30}, BLACK)
     assert "stroke-dasharray" not in row
+
+
+def test_takeover_card_has_title_lines_and_portrait():
+    from profile_assets.takeover import render_takeover
+
+    grid = np.zeros((8, 6), dtype=bool)
+    grid[2, 2] = True
+    card = {"title": "Robert Pattinson", "lines": ["is taking care of", "my GitHub profile now."],
+            "tagline": "On temporary assignment"}
+    svg = render_takeover(card, grid, BLACK)
+    content = _all_text(svg)
+    assert "ROBERT PATTINSON" in content and "my GitHub profile now." in content
+    assert "ON TEMPORARY ASSIGNMENT" in content
+    assert 'stroke-linecap="round"' in svg and "<circle" in svg  # portrait dots + rings
+    assert "—" not in svg

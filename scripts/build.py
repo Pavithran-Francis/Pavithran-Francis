@@ -18,6 +18,7 @@ from profile_assets.icons import load_icon_paths  # noqa: E402
 from profile_assets.orchestra import render_orchestra  # noqa: E402
 from profile_assets.programme import render_programme_header, render_programme_row  # noqa: E402
 from profile_assets.repertoire import render_header, render_track  # noqa: E402
+from profile_assets.takeover import render_takeover  # noqa: E402
 from profile_assets.theme import BLACK as THEME  # noqa: E402
 from profile_assets.tickets import render_ticket  # noqa: E402
 
@@ -36,6 +37,16 @@ def build(root: Path) -> List[Path]:
     hero = profile["hero"]
     orchestra = profile["orchestra"]
     rep = profile["repertoire"]
+    takeover = profile.get("takeover")
+    if takeover:
+        photo = root / takeover["portrait"]
+        if photo.exists():
+            grid = dot_grid(photo, takeover["cols"], takeover["rows"], invert=False,
+                            gamma=takeover["gamma"], outline=True)
+            write("takeover.svg", render_takeover(takeover, grid, THEME))
+        else:
+            print(f"note: {takeover['portrait']} not found, skipping takeover.svg", file=sys.stderr)
+
     # dots mark the light areas (the background is black), plus the silhouette outline
     grid = dot_grid(root / hero["portrait"], hero["cols"], hero["rows"],
                     invert=False, gamma=hero["gamma"], outline=True)

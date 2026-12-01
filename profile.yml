@@ -11,6 +11,18 @@ hero:
     - [Host, "Colombo, Sri Lanka"]
     - [Locale, "தமிழ் · English · සිංහල"]
 
+# The joke card shown above the "reveal" button. portrait = cut-out photo (transparent background).
+takeover:
+  portrait: assets/src/pattinson.png
+  cols: 40
+  rows: 22
+  gamma: 0.8
+  title: Robert Pattinson
+  lines:
+    - is taking care of
+    - my GitHub profile now.
+  tagline: On temporary assignment
+
 # Contents under the hero; README links each row to its section heading.
 programme:
   title: Programme

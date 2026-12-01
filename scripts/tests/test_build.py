@@ -48,3 +48,10 @@ def test_every_icon_slug_in_profile_is_vendored():
         assert ("icon" in p) != ("mono" in p), p
         if "icon" in p:
             assert (REPO / "assets" / "icons" / f"{p['icon']}.svg").exists(), p["icon"]
+
+
+def test_takeover_card_is_built_only_when_its_photo_exists(tmp_path):
+    root = _fixture_repo(tmp_path)
+    assert "takeover.svg" not in {p.name for p in build(root)}
+    Image.new("RGBA", (60, 60), (180, 160, 150, 255)).save(root / "assets" / "src" / "pattinson.png")
+    assert "takeover.svg" in {p.name for p in build(root)}
