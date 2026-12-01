@@ -16,14 +16,18 @@ def _fixture_repo(tmp_path):
     return tmp_path
 
 
-def test_build_writes_every_asset_for_both_themes(tmp_path):
+def test_build_writes_every_asset_once(tmp_path):
     root = _fixture_repo(tmp_path)
     names = sorted(p.name for p in build(root))
-    for theme in ("dark", "light"):
-        for stem in ("hero", "orchestra", "repertoire-header", "track-1", "track-2", "track-3",
-                     "ticket-linkedin", "ticket-email"):
-            assert f"{stem}-{theme}.svg" in names
-    assert len(names) == 16
+    assert names == sorted(f"{stem}.svg" for stem in (
+        "hero", "orchestra", "repertoire-header", "track-1", "track-2", "track-3",
+        "ticket-linkedin", "ticket-email"))
+
+
+def test_generated_assets_have_no_em_dashes(tmp_path):
+    root = _fixture_repo(tmp_path)
+    for p in build(root):
+        assert "\u2014" not in p.read_text(encoding="utf-8"), p.name
 
 
 def test_build_is_deterministic(tmp_path):

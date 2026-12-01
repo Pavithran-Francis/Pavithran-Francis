@@ -42,7 +42,7 @@ def render_orchestra(sections: List[Dict], podium: Dict, icons: Dict[str, str], 
         if section.get("note"):
             label += f" · {section['note'].upper()}"
         parts.append(
-            f'<text font-size="10" font-weight="700" letter-spacing="2" fill="{theme.accent}">'
+            f'<text font-size="10" font-weight="700" letter-spacing="2" fill="{theme.spark}">'
             f'<textPath href="#row{row}" startOffset="50%" text-anchor="middle">{esc(label)}</textPath></text>'
         )
         for i, p in enumerate(players):
@@ -58,12 +58,13 @@ def render_orchestra(sections: List[Dict], podium: Dict, icons: Dict[str, str], 
         f'stroke="{theme.accent}" stroke-width="1.5"/>'
     )
     parts.append(text(CX, py + 20, f"{podium['name'].upper()} · {podium['plays'].upper()}", size=10,
-                      fill=theme.accent, weight="700", anchor="middle", spacing=2))
+                      fill=theme.spark, weight="700", anchor="middle", spacing=2))
     players = podium["players"]
     step = pw / len(players)
     for i, p in enumerate(players):
         parts.append(_player(p, icons, CX - pw / 2 + step * (i + 0.5), py + 48, theme))
 
     height = py + ph + 16
-    body = f"<defs>{''.join(defs)}</defs>" + "".join(parts)
-    return document(WIDTH, height, body, title="The Orchestra — skills seating chart")
+    backdrop = f'<rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="14" fill="{theme.bg}"/>'
+    body = f"<defs>{''.join(defs)}</defs>" + backdrop + "".join(parts)
+    return document(WIDTH, height, body, title="The Orchestra: skills seating chart")

@@ -4,17 +4,11 @@ hero:
   portrait: assets/src/portrait.png
   cols: 56          # braille cells across
   rows: 28          # braille cells down
-  gamma:            # >1 darkens, <1 brightens the dotted areas
-    dark: 0.8
-    light: 1.6
+  gamma: 0.8        # >1 thins the dots, <1 fills them in
   user: pavi@colombo
   lines:
     - [OS, "CS @ IIT · Westminster '27"]
     - [Host, "Colombo, Sri Lanka"]
-    - [Shell, "TypeScript · Python · Java · Swift"]
-    - [Building, "PAVIX · FedTG-FraudBench"]
-    - [Research, "Federated graph fraud detection"]
-    - [Instrument, "B♭ Clarinet · Symphony Orch. of SL"]
     - [Locale, "தமிழ் · English · සිංහල"]
 
 # Front row first. icon = Simple Icons slug in assets/icons/; mono = monogram when there is no icon.

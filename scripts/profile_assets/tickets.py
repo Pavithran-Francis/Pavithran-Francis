@@ -24,13 +24,13 @@ def render_ticket(ticket: Dict, theme: Theme) -> str:
         f'stroke="{theme.accent}" stroke-width="1.5"/>'
         f'<line x1="{PERF_X}" y1="{4 + NOTCH_R}" x2="{PERF_X}" y2="{HEIGHT - 4 - NOTCH_R}" '
         f'stroke="{theme.muted}" stroke-width="1.5" stroke-dasharray="4 5"/></g>'
-        + text(28, 38, "ADMIT ONE", size=11, fill=theme.accent, weight="700", spacing=4)
+        + text(28, 38, "ADMIT ONE", size=11, fill=theme.spark, weight="700", spacing=4)
         + text(28, 80, ticket["title"], size=28, fill=theme.text, weight="800")
         + text(28, 104, ticket["detail"], size=13, fill=theme.muted)
         + text(28, 130, ticket["seat"].upper(), size=10, fill=theme.muted, spacing=2)
         + f'<g transform="rotate(-90 {stub_cx} {HEIGHT / 2})">'
-        + text(stub_cx, HEIGHT / 2 - 4, "FINALE", size=13, fill=theme.accent, weight="800", anchor="middle", spacing=4)
+        + text(stub_cx, HEIGHT / 2 - 4, "FINALE", size=13, fill=theme.spark, weight="800", anchor="middle", spacing=4)
         + text(stub_cx, HEIGHT / 2 + 16, "N° 27", size=10, fill=theme.muted, anchor="middle", spacing=2)
         + "</g>"
     )
-    return document(WIDTH, HEIGHT, body, title=f"Admit one — {ticket['title']}")
+    return document(WIDTH, HEIGHT, body, title=f"Admit one: {ticket['title']}")

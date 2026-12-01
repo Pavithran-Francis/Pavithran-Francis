@@ -1,4 +1,4 @@
-"""Generate every README SVG (light + dark) from profile.yml.
+"""Generate every README SVG from profile.yml.
 
 Usage: python scripts/build.py [repo_root]
 """
@@ -17,7 +17,7 @@ from profile_assets.hero import render_hero  # noqa: E402
 from profile_assets.icons import load_icon_paths  # noqa: E402
 from profile_assets.orchestra import render_orchestra  # noqa: E402
 from profile_assets.repertoire import render_header, render_track  # noqa: E402
-from profile_assets.theme import THEMES  # noqa: E402
+from profile_assets.theme import BLACK as THEME  # noqa: E402
 from profile_assets.tickets import render_ticket  # noqa: E402
 
 
@@ -35,21 +35,16 @@ def build(root: Path) -> List[Path]:
     hero = profile["hero"]
     orchestra = profile["orchestra"]
     rep = profile["repertoire"]
-    for theme in THEMES:
-        grid = dot_grid(
-            root / hero["portrait"], hero["cols"], hero["rows"],
-            invert=theme.name == "light",
-            gamma=hero["gamma"][theme.name],
-            outline=theme.name == "dark",
-        )
-        write(f"hero-{theme.name}.svg", render_hero(hero, grid, theme))
-        write(f"orchestra-{theme.name}.svg",
-              render_orchestra(orchestra["sections"], orchestra["podium"], icons, theme))
-        write(f"repertoire-header-{theme.name}.svg", render_header(rep["title"], rep["subtitle"], theme))
-        for n, track in enumerate(rep["tracks"], start=1):
-            write(f"track-{n}-{theme.name}.svg", render_track(n, track, n == 1, theme))
-        for ticket in profile["tickets"]:
-            write(f"ticket-{ticket['id']}-{theme.name}.svg", render_ticket(ticket, theme))
+    # dots mark the light areas (the background is black), plus the silhouette outline
+    grid = dot_grid(root / hero["portrait"], hero["cols"], hero["rows"],
+                    invert=False, gamma=hero["gamma"], outline=True)
+    write("hero.svg", render_hero(hero, grid, THEME))
+    write("orchestra.svg", render_orchestra(orchestra["sections"], orchestra["podium"], icons, THEME))
+    write("repertoire-header.svg", render_header(rep["title"], rep["subtitle"], THEME))
+    for n, track in enumerate(rep["tracks"], start=1):
+        write(f"track-{n}.svg", render_track(n, track, n == 1, THEME))
+    for ticket in profile["tickets"]:
+        write(f"ticket-{ticket['id']}.svg", render_ticket(ticket, THEME))
     return written
 
 

@@ -15,7 +15,7 @@ PROMPT_Y = 40
 PORTRAIT_Y = 60
 FONT = 13
 GAP = 36  # space between portrait and info column
-KEY_COLS = 11  # info keys are padded to this many characters
+KEY_COLS = 8   # info keys are padded to this many characters
 
 TYPE_STEP = 0.06   # s per typed character
 ROW_STEP = 0.06    # s per portrait row
@@ -47,7 +47,7 @@ def render_hero(info: Dict, grid: np.ndarray, theme: Theme) -> str:
 
     # 1. the typed command
     t = 0.0
-    parts.append(text(PAD, PROMPT_Y, "$", size=FONT, fill=theme.accent, weight="700"))
+    parts.append(text(PAD, PROMPT_Y, "$", size=FONT, fill=theme.spark, weight="700"))
     for i, ch in enumerate("neofetch"):
         t = 0.2 + i * TYPE_STEP
         parts.append(text(PAD + (2 + i) * char, PROMPT_Y, ch, size=FONT, fill=theme.text, cls="k", delay=t))
@@ -62,10 +62,11 @@ def render_hero(info: Dict, grid: np.ndarray, theme: Theme) -> str:
             )
     t += rows * ROW_STEP
 
-    # 3. info column
-    y = PORTRAIT_Y + 22
+    # 3. info column, centred vertically against the portrait
+    block_h = 20 + len(info["lines"]) * 28 + 48  # first baseline to last baseline
+    y = round(PORTRAIT_Y + portrait_h / 2 - block_h / 2 + 6)
     user = info["user"]
-    parts.append(text(info_x, y, user, size=FONT + 4, fill=theme.accent, weight="700", cls="a", delay=t))
+    parts.append(text(info_x, y, user, size=FONT + 4, fill=theme.spark, weight="700", cls="a", delay=t))
     t += LINE_STEP
     y += 20
     rule = "─" * max(len(user) + 12, 30)
@@ -78,20 +79,13 @@ def render_hero(info: Dict, grid: np.ndarray, theme: Theme) -> str:
             f'xml:space="preserve"><tspan fill="{theme.accent}" font-weight="700">{esc(key.ljust(KEY_COLS))}</tspan>'
             f'<tspan fill="{theme.text}">{esc(value)}</tspan></text>'
         )
-    t += LINE_STEP
-    y += 34
-    for i, colour in enumerate(theme.blocks):
-        parts.append(
-            f'<rect class="a" style="animation-delay:{num(t)}s" x="{num(info_x + i * 26)}" y="{y - 16}" '
-            f'width="24" height="20" rx="3" fill="{colour}"/>'
-        )
 
     # 4. a fresh prompt with a blinking cursor
     t += LINE_STEP
     y += 48
-    parts.append(text(info_x, y, "$", size=FONT, fill=theme.accent, weight="700", cls="a", delay=t))
+    parts.append(text(info_x, y, "$", size=FONT, fill=theme.spark, weight="700", cls="a", delay=t))
     parts.append(
         f'<rect class="cur" style="animation-delay:{num(t)}s" x="{num(info_x + 2 * char)}" y="{y - 13}" '
-        f'width="{num(char)}" height="16" fill="{theme.text}"/>'
+        f'width="{num(char)}" height="16" fill="{theme.spark}"/>'
     )
-    return document(WIDTH, height, "".join(parts), title=f"{user} — neofetch", style=STYLE)
+    return document(WIDTH, height, "".join(parts), title=f"{user}: neofetch", style=STYLE)
