@@ -1,0 +1,62 @@
+import xml.etree.ElementTree as ET
+
+import numpy as np
+
+from profile_assets.hero import render_hero
+from profile_assets.icons import draw_player
+from profile_assets.orchestra import render_orchestra
+from profile_assets.repertoire import render_header, render_track
+from profile_assets.theme import DARK, LIGHT
+from profile_assets.tickets import render_ticket
+
+SQUARE = "M0 0h24v24H0z"
+
+
+def _all_text(svg):
+    return "".join(ET.fromstring(svg).itertext())
+
+
+def test_hero_contains_info_and_portrait():
+    grid = np.zeros((8, 6), dtype=bool)
+    grid[0, 0] = True
+    info = {"user": "pavi@colombo", "lines": [["OS", "CS @ IIT"], ["Locale", "தமிழ் · English"]]}
+    svg = render_hero(info, grid, DARK)
+    content = _all_text(svg)
+    assert "pavi@colombo" in content and "CS @ IIT" in content and "தமிழ்" in content
+    assert 'stroke-linecap="round"' in svg       # the dots
+    assert "prefers-reduced-motion" in svg       # animation can be turned off
+    assert DARK.accent in svg
+
+
+def test_draw_player_falls_back_to_monogram():
+    assert "<path" in draw_player(SQUARE, "XX", 10, 10, 24, LIGHT)
+    mono = draw_player(None, "XG", 10, 10, 24, LIGHT)
+    assert "<circle" in mono and ">XG<" in mono
+
+
+def test_orchestra_labels_every_player_and_escapes_section_names():
+    sections = [
+        {"name": "Strings", "plays": "Backend", "players": [{"name": "FastAPI", "icon": "sq"}]},
+        {"name": "Keys & Harp", "plays": "ML", "note": "new", "players": [{"name": "XGBoost", "mono": "XG"}]},
+    ]
+    podium = {"name": "Podium", "plays": "AI tools", "players": [{"name": "Claude", "icon": "sq"}]}
+    svg = render_orchestra(sections, podium, {"sq": SQUARE}, DARK)
+    content = _all_text(svg)
+    for word in ("FastAPI", "XGBoost", "Claude", "KEYS & HARP · ML · NEW", "PODIUM · AI TOOLS"):
+        assert word in content
+
+
+def test_tracks_and_header():
+    header = render_header("Repertoire", "Pavithran Francis · 3 works", LIGHT)
+    assert "REPERTOIRE" in _all_text(header)
+    playing = render_track(1, {"title": "PAVIX", "stack": "Swift", "status": "v0.5.1"}, True, DARK)
+    idle = render_track(2, {"title": "Transposer", "stack": "FastAPI", "status": "open source"}, False, DARK)
+    assert 'class="eq"' in playing and "● v0.5.1" in _all_text(playing)
+    assert 'class="eq"' not in idle and ">2<" in idle
+
+
+def test_ticket_has_title_and_unique_mask():
+    svg = render_ticket({"id": "email", "title": "Email", "detail": "say hello", "seat": "Row F"}, DARK)
+    content = _all_text(svg)
+    assert "ADMIT ONE" in content and "Email" in content and "ROW F" in content
+    assert 'id="m-email"' in svg
