@@ -42,7 +42,7 @@ def build(root: Path) -> List[Path]:
         photo = root / takeover["portrait"]
         if photo.exists():
             grid = dot_grid(photo, takeover["cols"], takeover["rows"], invert=False,
-                            gamma=takeover["gamma"], outline=True)
+                            gamma=takeover["gamma"], outline=takeover.get("outline", True))
             write("takeover.svg", render_takeover(takeover, grid, THEME))
         else:
             print(f"note: {takeover['portrait']} not found, skipping takeover.svg", file=sys.stderr)

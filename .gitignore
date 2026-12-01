@@ -1,3 +1,6 @@
 __pycache__/
 .pytest_cache/
 .venv/
+
+# third-party photos: used to build assets/takeover.svg, not published
+assets/src/pattinson*

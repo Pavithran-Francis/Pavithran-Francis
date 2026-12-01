@@ -11,12 +11,15 @@ hero:
     - [Host, "Colombo, Sri Lanka"]
     - [Locale, "தமிழ் · English · සිංහල"]
 
-# The joke card shown above the "reveal" button. portrait = cut-out photo (transparent background).
+# The joke card shown above the "reveal" button. The photo is third-party, so it is gitignored:
+# only the generated assets/takeover.svg is committed. Without the photo the build skips this card.
 takeover:
+  # pattinson.png = pattinson-original.jpeg cropped to (300, 20, 660, 452) + ImageOps.autocontrast(cutoff=1)
   portrait: assets/src/pattinson.png
-  cols: 40
-  rows: 22
-  gamma: 0.8
+  cols: 52
+  rows: 28
+  gamma: 1.2
+  outline: false    # the photo's own dark background needs no silhouette outline
   title: Robert Pattinson
   lines:
     - is taking care of

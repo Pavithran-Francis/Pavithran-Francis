@@ -1,3 +1,12 @@
+<p align="center">
+  <img alt="Robert Pattinson is taking care of my GitHub profile now." src="assets/takeover.svg" width="100%">
+</p>
+
+<details>
+<summary align="center"><kbd>&nbsp;<b>REVEAL PAVITHRAN'S INFO</b>&nbsp;</kbd></summary>
+
+<br/>
+
 <p align="center"><b>வணக்கம் · ආයුබෝවන් · Hello</b></p>
 
 <p align="center">
@@ -61,3 +70,5 @@ privacy-preserving fraud detection for my final-year project.
 <p align="center">
   <img alt="Contribution graph being eaten by a red snake" src="https://raw.githubusercontent.com/Pavithran-Francis/Pavithran-Francis/output/snake.svg" width="100%">
 </p>
+
+</details>

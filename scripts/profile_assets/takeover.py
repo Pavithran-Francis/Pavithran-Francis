@@ -42,7 +42,7 @@ def render_takeover(card: Dict, grid: np.ndarray, theme: Theme) -> str:
         parts.append(
             f'<circle class="ring" style="--o:{num(cx)}px {num(cy)}px;animation-delay:{num(i * 0.25)}s" '
             f'cx="{num(cx)}" cy="{num(cy)}" r="{num(r)}" fill="none" stroke="{theme.spark}" '
-            f'stroke-width="{num(2.5 - i * 0.3)}" stroke-opacity="{num(0.9 - i * 0.12)}"/>'
+            f'stroke-width="{num(2 - i * 0.25)}" stroke-opacity="{num(0.5 - i * 0.07)}"/>'
         )
     for i, d in enumerate(dot_rows(grid, px, py)):
         if d:
