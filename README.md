@@ -48,14 +48,8 @@ reliable, then perform like it's easy.
     <source media="(prefers-color-scheme: dark)" srcset="assets/track-1-dark.svg">
     <img alt="1. PAVIX — Swift · macOS — v0.5.1 · private" src="assets/track-1-light.svg" width="100%">
   </picture>
-  <a href="https://github.com/Pavithran-Francis/music-notation-transposer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dark.svg">
-    <img alt="2. Sheet Music Transposer — FastAPI · React — open source" src="assets/track-2-light.svg" width="100%">
-  </picture></a>
-  <a href="https://tic-tac-toe-six-sooty-85.vercel.app"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dark.svg">
-    <img alt="3. Tic-Tac-Toe Live — React · Socket.IO — live" src="assets/track-3-light.svg" width="100%">
-  </picture></a>
+  <a href="https://github.com/Pavithran-Francis/music-notation-transposer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-2-dark.svg"><img alt="2. Sheet Music Transposer — FastAPI · React — open source" src="assets/track-2-light.svg" width="100%"></picture></a>
+  <a href="https://tic-tac-toe-six-sooty-85.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/track-3-dark.svg"><img alt="3. Tic-Tac-Toe Live — React · Socket.IO — live" src="assets/track-3-light.svg" width="100%"></picture></a>
   <br/><sub><a href="https://github.com/Pavithran-Francis/Tic-Tac-Toe">Tic-Tac-Toe source →</a></sub>
 </p>
 
@@ -72,14 +66,8 @@ reliable, then perform like it's easy.
 *Fortissimo — come say hello*
 
 <p align="center">
-  <a href="https://linkedin.com/in/pavithranfrancis"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ticket-linkedin-dark.svg">
-    <img alt="Admit one — LinkedIn /pavithranfrancis" src="assets/ticket-linkedin-light.svg" width="400">
-  </picture></a>
-  <a href="mailto:pavithranfrancis123@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ticket-email-dark.svg">
-    <img alt="Admit one — Email, say hello" src="assets/ticket-email-light.svg" width="400">
-  </picture></a>
+  <a href="https://linkedin.com/in/pavithranfrancis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticket-linkedin-dark.svg"><img alt="Admit one — LinkedIn /pavithranfrancis" src="assets/ticket-linkedin-light.svg" width="400"></picture></a>
+  <a href="mailto:pavithranfrancis123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticket-email-dark.svg"><img alt="Admit one — Email, say hello" src="assets/ticket-email-light.svg" width="400"></picture></a>
 </p>
 
 <p align="center"><i>— Fin. —</i></p>
