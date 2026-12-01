@@ -1,0 +1,59 @@
+"""Generate every README SVG (light + dark) from profile.yml.
+
+Usage: python scripts/build.py [repo_root]
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+from typing import List
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from profile_assets.braille import dot_grid  # noqa: E402
+from profile_assets.hero import render_hero  # noqa: E402
+from profile_assets.icons import load_icon_paths  # noqa: E402
+from profile_assets.orchestra import render_orchestra  # noqa: E402
+from profile_assets.repertoire import render_header, render_track  # noqa: E402
+from profile_assets.theme import THEMES  # noqa: E402
+from profile_assets.tickets import render_ticket  # noqa: E402
+
+
+def build(root: Path) -> List[Path]:
+    profile = yaml.safe_load((root / "profile.yml").read_text(encoding="utf-8"))
+    icons = load_icon_paths(root / "assets" / "icons")
+    out_dir = root / "assets"
+    written: List[Path] = []
+
+    def write(name: str, svg: str) -> None:
+        path = out_dir / name
+        path.write_text(svg, encoding="utf-8")
+        written.append(path)
+
+    hero = profile["hero"]
+    orchestra = profile["orchestra"]
+    rep = profile["repertoire"]
+    for theme in THEMES:
+        grid = dot_grid(
+            root / hero["portrait"], hero["cols"], hero["rows"],
+            invert=theme.name == "light",
+            gamma=hero["gamma"][theme.name],
+            outline=theme.name == "dark",
+        )
+        write(f"hero-{theme.name}.svg", render_hero(hero, grid, theme))
+        write(f"orchestra-{theme.name}.svg",
+              render_orchestra(orchestra["sections"], orchestra["podium"], icons, theme))
+        write(f"repertoire-header-{theme.name}.svg", render_header(rep["title"], rep["subtitle"], theme))
+        for n, track in enumerate(rep["tracks"], start=1):
+            write(f"track-{n}-{theme.name}.svg", render_track(n, track, n == 1, theme))
+        for ticket in profile["tickets"]:
+            write(f"ticket-{ticket['id']}-{theme.name}.svg", render_ticket(ticket, theme))
+    return written
+
+
+if __name__ == "__main__":
+    root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
+    for p in build(root):
+        print(p.relative_to(root))

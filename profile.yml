@@ -1,0 +1,93 @@
+# Content for the generated README assets. Edit, then run: python scripts/build.py
+
+hero:
+  portrait: assets/src/portrait.png
+  cols: 56          # braille cells across
+  rows: 28          # braille cells down
+  gamma:            # >1 darkens, <1 brightens the dotted areas
+    dark: 0.8
+    light: 1.6
+  user: pavi@colombo
+  lines:
+    - [OS, "CS @ IIT · Westminster '27"]
+    - [Host, "Colombo, Sri Lanka"]
+    - [Shell, "TypeScript · Python · Java · Swift"]
+    - [Building, "PAVIX · FedTG-FraudBench"]
+    - [Research, "Federated graph fraud detection"]
+    - [Instrument, "B♭ Clarinet · Symphony Orch. of SL"]
+    - [Locale, "தமிழ் · English · සිංහල"]
+
+# Front row first. icon = Simple Icons slug in assets/icons/; mono = monogram when there is no icon.
+orchestra:
+  sections:
+    - name: Strings
+      plays: Backend
+      players:
+        - {name: FastAPI, icon: fastapi}
+        - {name: Node.js, icon: nodedotjs}
+        - {name: Express, icon: express}
+        - {name: Spring Boot, icon: springboot}
+        - {name: SQLAlchemy, icon: sqlalchemy}
+        - {name: MySQL, icon: mysql}
+        - {name: MongoDB, icon: mongodb}
+    - name: Woodwinds
+      plays: Languages
+      note: my section
+      players:
+        - {name: Java, icon: openjdk}
+        - {name: TypeScript, icon: typescript}
+        - {name: JavaScript, icon: javascript}
+        - {name: Python, icon: python}
+        - {name: Swift, icon: swift}
+    - name: Keys & Harp
+      plays: ML
+      players:
+        - {name: PyTorch, icon: pytorch}
+        - {name: PyG, icon: pyg}
+        - {name: scikit-learn, icon: scikitlearn}
+        - {name: XGBoost, mono: XG}
+        - {name: pandas, icon: pandas}
+    - name: Brass
+      plays: Frontend
+      players:
+        - {name: React, icon: react}
+        - {name: Next.js, icon: nextdotjs}
+        - {name: Angular, icon: angular}
+        - {name: Tailwind, icon: tailwindcss}
+        - {name: Bootstrap, icon: bootstrap}
+        - {name: HTML5, icon: html5}
+        - {name: CSS3, icon: css}
+        - {name: Figma, icon: figma}
+    - name: Percussion
+      plays: DevOps & Tools
+      players:
+        - {name: Docker, icon: docker}
+        - {name: Azure, mono: Az}
+        - {name: Cloud Run, icon: googlecloud}
+        - {name: Actions, icon: githubactions}
+        - {name: Vercel, icon: vercel}
+        - {name: pytest, icon: pytest}
+        - {name: Git, icon: git}
+        - {name: Bitbucket, icon: bitbucket}
+        - {name: Jira, icon: jira}
+        - {name: Postman, icon: postman}
+  podium:
+    name: Podium
+    plays: AI tools
+    players:
+      - {name: Claude, icon: claude}
+      - {name: Copilot, icon: githubcopilot}
+      - {name: Cursor, icon: cursor}
+      - {name: Copilot Studio, mono: CS}
+
+repertoire:
+  title: Repertoire
+  subtitle: Pavithran Francis · 3 works
+  tracks:   # the first track is drawn as "now playing"
+    - {title: PAVIX, stack: "Swift · macOS", status: "v0.5.1 · private"}
+    - {title: Sheet Music Transposer, stack: "FastAPI · React", status: open source}
+    - {title: Tic-Tac-Toe Live, stack: "React · Socket.IO", status: live}
+
+tickets:
+  - {id: linkedin, title: LinkedIn, detail: /pavithranfrancis, seat: "Row F · Seat 27"}
+  - {id: email, title: Email, detail: say hello, seat: "Row F · Seat 27"}
