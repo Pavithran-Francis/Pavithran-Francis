@@ -3,7 +3,7 @@
 </p>
 
 <details>
-<summary align="center"><h2>🕶️ <code>&nbsp;Check out my section before he notices&nbsp;</code></h2></summary>
+<summary align="center"><h2>😎 <code>&nbsp;Check out my section before he notices&nbsp;</code></h2></summary>
 
 <br/>
 
