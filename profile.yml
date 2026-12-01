@@ -11,6 +11,16 @@ hero:
     - [Host, "Colombo, Sri Lanka"]
     - [Locale, "தமிழ் · English · සිංහල"]
 
+# Contents under the hero; README links each row to its section heading.
+programme:
+  title: Programme
+  rows:
+    - {numeral: I., title: Overture, desc: about me}
+    - {numeral: II., title: The Orchestra, desc: skills}
+    - {numeral: III., title: Repertoire, desc: projects}
+    - {numeral: IV., title: In Rehearsal, desc: now building}
+    - {numeral: V., title: Finale, desc: contact}
+
 # Front row first. icon = Simple Icons slug in assets/icons/; mono = monogram when there is no icon.
 orchestra:
   sections:

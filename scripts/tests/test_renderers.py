@@ -61,3 +61,23 @@ def test_ticket_has_title_and_unique_mask():
     content = _all_text(svg)
     assert "ADMIT ONE" in content and "Email" in content and "ROW F" in content
     assert 'id="m-email"' in svg
+
+
+def test_programme_header_and_rows():
+    from profile_assets.programme import COL_RIGHT, render_programme_header, render_programme_row
+
+    header = render_programme_header("Programme", BLACK)
+    assert "~ P R O G R A M M E ~" in _all_text(header)
+    row = render_programme_row({"numeral": "II.", "title": "The Orchestra", "desc": "skills"}, BLACK)
+    root = ET.fromstring(row)
+    assert "II." in _all_text(row) and "The Orchestra" in _all_text(row)
+    desc = [t for t in root.iter("{http://www.w3.org/2000/svg}text") if t.text == "skills"][0]
+    assert desc.get("text-anchor") == "end" and float(desc.get("x")) == COL_RIGHT  # right-aligned column
+    assert "stroke-dasharray" in row  # dotted leader
+
+
+def test_programme_row_drops_leader_when_text_is_too_long():
+    from profile_assets.programme import render_programme_row
+
+    row = render_programme_row({"numeral": "I.", "title": "A" * 40, "desc": "B" * 30}, BLACK)
+    assert "stroke-dasharray" not in row

@@ -5,23 +5,21 @@
 </p>
 
 <p align="center">
-  <sub>~ P R O G R A M M E ~</sub><br/>
-  <a href="#i-overture">I. Overture</a> · · · · · · · about me<br/>
-  <a href="#ii-the-orchestra">II. The Orchestra</a> · · · · · · · skills<br/>
-  <a href="#iii-repertoire">III. Repertoire</a> · · · · · · · projects<br/>
-  <a href="#iv-in-rehearsal">IV. In Rehearsal</a> · · · · · · · now building<br/>
-  <a href="#v-finale-">V. Finale</a> · · · · · · · contact
+  <img alt="Programme" src="assets/programme-header.svg" width="640">
+  <a href="#i-overture"><img alt="I. Overture: about me" src="assets/programme-1.svg" width="640"></a>
+  <a href="#ii-the-orchestra"><img alt="II. The Orchestra: skills" src="assets/programme-2.svg" width="640"></a>
+  <a href="#iii-repertoire"><img alt="III. Repertoire: projects" src="assets/programme-3.svg" width="640"></a>
+  <a href="#iv-in-rehearsal"><img alt="IV. In Rehearsal: now building" src="assets/programme-4.svg" width="640"></a>
+  <a href="#v-finale-"><img alt="V. Finale: contact" src="assets/programme-5.svg" width="640"></a>
 </p>
 
 ## I. Overture
 *Adagio · an introduction*
 
-I'm Pavithran, a final-year Computer Science student in Colombo who plays two instruments:
-a keyboard and a B♭ clarinet.
-
-By day I build full-stack products and native macOS apps; by night I'm in the clarinet section
-of the Symphony Orchestra of Sri Lanka. Both taught me the same thing: rehearse until it's
-reliable, then perform like it's easy.
+Computer Science student at the University of Westminster. Classical clarinetist with the
+Symphony Orchestra of Sri Lanka. I build stuff for fun: full-stack web apps, native macOS tools
+and anything that lets music and code meet. Right now I'm finishing my degree and researching
+privacy-preserving fraud detection for my final-year project.
 
 ## II. The Orchestra
 *Tutti · everyone on stage*

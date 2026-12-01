@@ -20,7 +20,8 @@ def test_build_writes_every_asset_once(tmp_path):
     root = _fixture_repo(tmp_path)
     names = sorted(p.name for p in build(root))
     assert names == sorted(f"{stem}.svg" for stem in (
-        "hero", "orchestra", "repertoire-header", "track-1", "track-2", "track-3",
+        "hero", "programme-header", "programme-1", "programme-2", "programme-3", "programme-4",
+        "programme-5", "orchestra", "repertoire-header", "track-1", "track-2", "track-3",
         "ticket-linkedin", "ticket-email"))
 
 

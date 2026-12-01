@@ -16,6 +16,7 @@ from profile_assets.braille import dot_grid  # noqa: E402
 from profile_assets.hero import render_hero  # noqa: E402
 from profile_assets.icons import load_icon_paths  # noqa: E402
 from profile_assets.orchestra import render_orchestra  # noqa: E402
+from profile_assets.programme import render_programme_header, render_programme_row  # noqa: E402
 from profile_assets.repertoire import render_header, render_track  # noqa: E402
 from profile_assets.theme import BLACK as THEME  # noqa: E402
 from profile_assets.tickets import render_ticket  # noqa: E402
@@ -39,6 +40,9 @@ def build(root: Path) -> List[Path]:
     grid = dot_grid(root / hero["portrait"], hero["cols"], hero["rows"],
                     invert=False, gamma=hero["gamma"], outline=True)
     write("hero.svg", render_hero(hero, grid, THEME))
+    write("programme-header.svg", render_programme_header(profile["programme"]["title"], THEME))
+    for n, row in enumerate(profile["programme"]["rows"], start=1):
+        write(f"programme-{n}.svg", render_programme_row(row, THEME))
     write("orchestra.svg", render_orchestra(orchestra["sections"], orchestra["podium"], icons, THEME))
     write("repertoire-header.svg", render_header(rep["title"], rep["subtitle"], THEME))
     for n, track in enumerate(rep["tracks"], start=1):
