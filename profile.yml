@@ -5,7 +5,8 @@ hero:
   cols: 56          # braille cells across
   rows: 28          # braille cells down
   gamma: 0.8        # >1 thins the dots, <1 fills them in
-  user: pavi@colombo
+  name: Pavithran Francis   # drawn in the takeover card's title lettering
+  alias: PaviDev            # shown in red as "a.k.a. PaviDev"
   lines:
     - [OS, "CS @ IIT · Westminster '27"]
     - [Host, "Colombo, Sri Lanka"]

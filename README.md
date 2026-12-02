@@ -10,7 +10,7 @@
 <p align="center"><b>வணக்கம் · ආයුබෝවන් · Hello</b></p>
 
 <p align="center">
-  <img alt="pavi@colombo neofetch: braille portrait of Pavithran Francis beside system info" src="assets/hero.svg" width="100%">
+  <img alt="Pavithran Francis a.k.a. PaviDev neofetch: braille portrait beside system info" src="assets/hero.svg" width="100%">
 </p>
 
 <p align="center">

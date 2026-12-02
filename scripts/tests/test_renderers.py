@@ -19,14 +19,27 @@ def _all_text(svg):
 def test_hero_contains_info_and_portrait():
     grid = np.zeros((8, 6), dtype=bool)
     grid[0, 0] = True
-    info = {"user": "pavi@colombo", "lines": [["OS", "CS @ IIT"], ["Locale", "தமிழ் · English"]]}
+    info = {"name": "Pavithran Francis", "alias": "PaviDev",
+            "lines": [["OS", "CS @ IIT"], ["Locale", "தமிழ் · English"]]}
     svg = render_hero(info, grid, BLACK)
     content = _all_text(svg)
-    assert "pavi@colombo" in content and "CS @ IIT" in content and "தமிழ்" in content
+    assert "CS @ IIT" in content and "தமிழ்" in content
+    assert "pavi@colombo" not in content
     assert 'stroke-linecap="round"' in svg       # the dots
     assert "prefers-reduced-motion" in svg       # animation can be turned off
     assert BLACK.accent in svg and BLACK.spark in svg   # gold portrait, red prompt/cursor
     assert "\u2014" not in svg
+
+
+def test_hero_name_uses_takeover_title_style_and_alias_is_red():
+    grid = np.zeros((8, 6), dtype=bool)
+    info = {"name": "Pavithran Francis", "alias": "PaviDev", "lines": [["OS", "CS @ IIT"]]}
+    root = ET.fromstring(render_hero(info, grid, BLACK))
+    texts = {"".join(t.itertext()): t for t in root.iter("{http://www.w3.org/2000/svg}text")}
+    name = texts["PAVITHRAN FRANCIS"]   # same look as the ROBERT PATTINSON title
+    assert (name.get("font-size"), name.get("font-weight"), name.get("letter-spacing"),
+            name.get("fill")) == ("30", "800", "3", BLACK.accent)
+    assert texts["a.k.a. PaviDev"].get("fill") == BLACK.spark
 
 
 def test_draw_player_falls_back_to_monogram():

@@ -63,13 +63,19 @@ def render_hero(info: Dict, grid: np.ndarray, theme: Theme) -> str:
     t += rows * ROW_STEP
 
     # 3. info column, centred vertically against the portrait
-    block_h = 20 + len(info["lines"]) * 28 + 48  # first baseline to last baseline
-    y = round(PORTRAIT_Y + portrait_h / 2 - block_h / 2 + 6)
-    user = info["user"]
-    parts.append(text(info_x, y, user, size=FONT + 4, fill=theme.spark, weight="700", cls="a", delay=t))
+    block_h = 28 + 24 + len(info["lines"]) * 28 + 48  # first baseline to last baseline
+    y = round(PORTRAIT_Y + portrait_h / 2 - block_h / 2 + 12)
+    name = info["name"]
+    # same lettering as the takeover card's ROBERT PATTINSON title
+    parts.append(text(info_x, y, name.upper(), size=30, fill=theme.accent, weight="800", spacing=3,
+                      cls="a", delay=t))
     t += LINE_STEP
-    y += 20
-    rule = "─" * max(len(user) + 12, 30)
+    y += 28
+    parts.append(text(info_x, y, f"a.k.a. {info['alias']}", size=FONT + 3, fill=theme.spark, weight="700",
+                      cls="a", delay=t))
+    t += LINE_STEP
+    y += 24
+    rule = "─" * 30
     parts.append(text(info_x, y, rule, size=FONT, fill=theme.muted, cls="a", delay=t))
     for key, value in info["lines"]:
         t += LINE_STEP
@@ -88,4 +94,4 @@ def render_hero(info: Dict, grid: np.ndarray, theme: Theme) -> str:
         f'<rect class="cur" style="animation-delay:{num(t)}s" x="{num(info_x + 2 * char)}" y="{y - 13}" '
         f'width="{num(char)}" height="16" fill="{theme.spark}"/>'
     )
-    return document(WIDTH, height, "".join(parts), title=f"{user}: neofetch", style=STYLE)
+    return document(WIDTH, height, "".join(parts), title=f"{name} a.k.a. {info['alias']}: neofetch", style=STYLE)
